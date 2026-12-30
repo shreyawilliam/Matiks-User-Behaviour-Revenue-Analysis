@@ -133,7 +133,7 @@ Throughout the analysis, several assumptions were made to manage challenges with
 
 2. Revenue is lifetime revenue per user. Older signup cohorts have had longer to spend, so cohort comparisons are approximate.
 
-3. 206 users had a last login before their signup date. These were flagged, their lifespan was left blank, and they are excluded from login-gap analysis. They are kept for revenue and segment analysis.
+3. 206 users had a last login before their signup date. These were flagged, their lifespan was left blank, and they are excluded from login-gap analysis. They are kept for revenue and segment analysis. All 206 users with a last login before signup date joined in April or May 2025, which suggests a tracking or data-generation issue for recent signups.
 
 4. 17 free-tier users had revenue but no purchases. Their revenue was set to 0 in clean_total_revenue_usd. This assumes revenue should follow purchases, although the data shows the two do not track each other closely. The effect is small (17 rows).
 
