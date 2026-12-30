@@ -18,11 +18,11 @@ Insights and recommendations are provided on the following key areas:
 
 1. **Excel** and **SQL** used to inspect and clean the data (audit checks and the users_analysis view).
 
-2. **Targeted SQL queries for each business question** are in the same file, each with a comment stating the question and the **results report**.
+2. **[Targeted SQL queries](https://github.com/shreyawilliam/Matiks-User-Behaviour-Revenue-Analysis/blob/main/matiks_analysis.sql) for each business question** are in the same file, each with a comment stating the question and the [**results report**](https://github.com/shreyawilliam/Matiks-User-Behaviour-Revenue-Analysis/blob/main/results.md).
 
-3. An **interactive Power BI dashboard** (3 pages) was built to explore the data. A pdf export of the dashboard is also included
+3. An **interactive Power BI dashboard** (3 pages) was built to explore the data. A [pdf export](https://github.com/shreyawilliam/Matiks-User-Behaviour-Revenue-Analysis/blob/main/matiks_analysis_visualisation.pdf) of the dashboard is also included
 
-4. The 4-slide **insights report** is showcased
+4. The 4-slide [**insights report**](https://github.com/shreyawilliam/Matiks-User-Behaviour-Revenue-Analysis/blob/main/Matiks%20User%20Behaviour%20%26%20Revenue%20Analysis%20Insights.pdf) is showcased
 
 ## Data Structure & Initial Checks
 - The data is a single table, users, with 10,000 records and 20 original columns, so there is no entity relationship diagram. The columns fall into five groups:
