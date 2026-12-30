@@ -7,7 +7,7 @@ The task came with a user-level dataset. The brief was to analyse behavioural an
 
 _The data covers 10,000 users of four game titles (BattleZone, MysticWar, QuestRaid, SpeedRun), played on PC, mobile and console. Each user has a subscription tier (Free, Silver, Gold, Platinum), a referral source, a preferred game mode, activity totals and lifetime revenue. It is a one-row-per-user snapshot, not an activity log, with last logins between 22 April and 21 May 2025._
 
-Key metrics used throughout: total users, total revenue, ARPU (average revenue per user), median revenue, share of high spenders, and users active within 1, 7 and 30 days of the snapshot date (21 May 2025).
+**Key metrics used throughout:** total users, total revenue, ARPU (average revenue per user), median revenue, share of high spenders, and users active within 1, 7 and 30 days of the snapshot date (21 May 2025).
 
 Insights and recommendations are provided on the following key areas:
 - **Category 1**: Revenue structure (how revenue is distributed across users)
@@ -150,3 +150,4 @@ Throughout the analysis, several assumptions were made to manage challenges with
 
 10. Country looks unvalidated (it includes territories with almost no population) and was not used as a segment. Rank tier was not analysed.
 
+SHREYA WILLIAM [LinkedIn](https://www.linkedin.com/in/shreya-william-a9188b210/))
