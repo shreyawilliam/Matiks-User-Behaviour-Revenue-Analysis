@@ -3,9 +3,8 @@ Matiks is a Bengaluru-based competitive "mind sports" and social gaming platform
 
 __This dataset was publicly distributed as part of an open hiring assessment by Matiks for Data Analyst in Product & Growth. All analysis, data modeling, and dashboarding were completed independently to demonstrate product analytics and user-behavior tracking skills.__ [Original task](https://docs.google.com/document/d/1dnTmFMUdVUNG4HuEhONNbpYk1Ls7FAubIP88jJnKnbU/edit?tab=t.0).
 
-The task came with a user-level dataset. The brief was to analyse behavioural and revenue data and explain what is working, what is not, and where the opportunities lie, using an interactive dashboard and a short insights report.
-
-_The data covers 10,000 users of four game titles (BattleZone, MysticWar, QuestRaid, SpeedRun), played on PC, mobile and console. Each user has a subscription tier (Free, Silver, Gold, Platinum), a referral source, a preferred game mode, activity totals and lifetime revenue. It is a one-row-per-user snapshot, not an activity log, with last logins between 22 April and 21 May 2025._
+__The task came with a user-level dataset. The brief was to analyse behavioural and revenue data and explain what is working, what is not, and where the opportunities lie, using an interactive dashboard and a short insights report.
+The data covers 10,000 users of four game titles (BattleZone, MysticWar, QuestRaid, SpeedRun), played on PC, mobile and console. Each user has a subscription tier (Free, Silver, Gold, Platinum), a referral source, a preferred game mode, activity totals and lifetime revenue. It is a one-row-per-user snapshot, not an activity log, with last logins between 22 April and 21 May 2025._
 
 **Key metrics used throughout:** total users, total revenue, ARPU (average revenue per user), median revenue, share of high spenders, and users active within 1, 7 and 30 days of the snapshot date (21 May 2025).
 
@@ -150,4 +149,4 @@ Throughout the analysis, several assumptions were made to manage challenges with
 
 10. Country looks unvalidated (it includes territories with almost no population) and was not used as a segment. Rank tier was not analysed.
 
-SHREYA WILLIAM [LinkedIn](https://www.linkedin.com/in/shreya-william-a9188b210/))
+SHREYA WILLIAM [LinkedIn](https://www.linkedin.com/in/shreya-william-a9188b210/)
