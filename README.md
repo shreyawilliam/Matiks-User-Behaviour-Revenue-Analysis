@@ -18,7 +18,7 @@ Insights and recommendations are provided on the following key areas:
 
 1. **Excel** and **SQL** used to inspect and clean the data (audit checks and the users_analysis view).
 
-2. **Targeted SQL queries for each business question** are in the same file, each with a comment stating the question and the result.
+2. **Targeted SQL queries for each business question** are in the same file, each with a comment stating the question and the **results report**.
 
 3. An **interactive Power BI dashboard** (3 pages) was built to explore the data. A pdf export of the dashboard is also included
 
