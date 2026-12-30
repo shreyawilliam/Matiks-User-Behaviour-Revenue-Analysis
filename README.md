@@ -1,7 +1,7 @@
 # Matiks User Behaviour Revenue Analysis
 Matiks is a Bengaluru-based competitive "mind sports" and social gaming platform that turns mental math, logic, and memory puzzles into fast-paced multiplayer games. Founded in 2024, Designed as a productive alternative to doomscrolling, Instead of long study sessions, the product relies on 60-second real-time 1v1 duels, solo puzzle feeds, and user-generated brain games via Jelo. Matiks operates on a freemium, habit-led consumer model where top-of-funnel volume and retention precede aggressive monetization. 
 
-This dataset was publicly distributed as part of an open hiring assessment by Matiks for Data Analyst in Product & Growth. All analysis, data modeling, and dashboarding were completed independently to demonstrate product analytics and user-behavior tracking skills. Original task: [link].
+_This dataset was publicly distributed as part of an open hiring assessment by Matiks for Data Analyst in Product & Growth. All analysis, data modeling, and dashboarding were completed independently to demonstrate product analytics and user-behavior tracking skills.__ [Original task](https://docs.google.com/document/d/1dnTmFMUdVUNG4HuEhONNbpYk1Ls7FAubIP88jJnKnbU/edit?tab=t.0).
 
 The task came with a user-level dataset. The brief was to analyse behavioural and revenue data and explain what is working, what is not, and where the opportunities lie, using an interactive dashboard and a short insights report.
 
